@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-30T12:50:45 IST" name="Suite" finished-at="2026-11-30T12:50:50 IST" duration-ms="4862">
+    <groups>
+    </groups>
+    <test started-at="2026-11-30T12:50:45 IST" name="Test" finished-at="2026-11-30T12:50:50 IST" duration-ms="4862">
+      <class name="demo.LoginTest">
+        <test-method signature="verifyGoogleTitle()[pri:0, instance:demo.LoginTest@48f2bd5b]" started-at="2026-11-30T12:50:45 IST" name="verifyGoogleTitle" finished-at="2026-11-30T12:50:49 IST" duration-ms="4536" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyGoogleTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:demo.LoginTest@48f2bd5b]" started-at="2026-11-30T12:50:49 IST" name="tearDown" finished-at="2026-11-30T12:50:50 IST" duration-ms="233" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- demo.LoginTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
